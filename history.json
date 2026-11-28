@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-10-29",
-    "canonical_urls": [
-      "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-      "https://developer.nvidia.com/blog/unlocking-tensor-core-performance-for-machine-learning-interatomic-potentials",
-      "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "https://blogs.nvidia.com/blog/geforce-now-thursday-phantom-blade-zero",
-      "https://huggingface.co/blog/mistral-large4"
-    ],
-    "article_hashes": [
-      "e508e29ae812fe586e8d04934be66406c6967422e675f969f84a3d3abfd18b22",
-      "c37d4b7dab3a156e6535b3ec24845eaac69f6b0e7c279d61651db6d4bbd02cdc",
-      "0f01adb2acab0a67ba71c0b077a856b8d5e6ddb0aecdbfc3051cca05fba1e4d6",
-      "ea413dd27e3e4bb89632d3412623c662a59d89ab30210d48446477338b116d35",
-      "b6b30743068c26272d898fb0a6f1ecbc2f9f86806ca564a0085874621ca143e5"
-    ],
-    "titles": [
-      "Granite Switch 4.1.1 — Update models like you update software",
-      "Unlocking Tensor Core Performance for Machine Learning Interatomic Potentials",
-      "How we detect frontier model misalignment",
-      "Slice Into GFN Thursday: ‘Phantom Blade Zero’ Launches on GeForce NOW",
-      "Welcome Le Chonk: Mistral Large 4 on Hugging Face"
-    ],
-    "smtp_accepted_at_utc": "2026-10-29T17:33:32.302163Z"
-  },
-  {
     "digest_date_local": "2026-10-30",
     "canonical_urls": [
       "https://developer.nvidia.com/blog/build-specialized-agents-on-a-stack-you-control-with-nvidia-nemoclaw",
@@ -745,5 +720,27 @@
       "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models"
     ],
     "smtp_accepted_at_utc": "2026-11-27T20:19:57.194708Z"
+  },
+  {
+    "digest_date_local": "2026-11-28",
+    "canonical_urls": [
+      "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
+      "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+      "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs",
+      "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots"
+    ],
+    "article_hashes": [
+      "9ae9502f9a56afa942dd00c49a2908383bb68e0332fc0a69bc2a933a6f47d858",
+      "e6b9a392e9dfb23406bc3c3a29ee451e23b3ccacd6780a07ce68a22c2e0c2df5",
+      "2ec6f3df5316a6a175808deebaafe6eb57c522bb2d99116a768d8c74affdaf3a",
+      "8f18315375d127f65b46b9ed249ed522f016796d1fd415a0ff9c9005fddeb57e"
+    ],
+    "titles": [
+      "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+      "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+      "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots"
+    ],
+    "smtp_accepted_at_utc": "2026-11-28T19:08:42.409073Z"
   }
 ]

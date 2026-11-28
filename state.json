@@ -1,18 +1,17 @@
 {
   "schema_version": 1,
-  "digest_date_local": "2026-11-27",
+  "digest_date_local": "2026-11-28",
   "status": "sent",
   "run_kind": "principal",
-  "run_id": "4b918801-45f7-4cfc-b4f8-508beec25858",
-  "started_at_utc": "2026-11-27T20:19:53.799714Z",
-  "finished_at_utc": "2026-11-27T20:19:57.194708Z",
-  "smtp_message_id": "<976bd5987ed158085ccacae3abb3a295@ai-news-digest.github-actions>",
+  "run_id": "7d2cb104-e8e7-428d-98b7-695859d00307",
+  "started_at_utc": "2026-11-28T19:08:38.660523Z",
+  "finished_at_utc": "2026-11-28T19:08:42.409073Z",
+  "smtp_message_id": "<351363d1171a997dc983a6da522a269a@ai-news-digest.github-actions>",
   "selected_articles": [
-    "e71f546d11bdd702939c4968",
-    "56af5a3cbe24017923ab9e8a",
-    "53812a755cd6942b1584c06e",
-    "2e23662eb0362aee98566e1c",
-    "f12d571cb54e53e98a121be5"
+    "3519829d6476bf645cd8c282",
+    "779e3866985a41f18cf5ec9c",
+    "f20db45bbb2f2ce9f6a544d2",
+    "edd5be2cbfe4ff716eca35c6"
   ],
   "last_error": null
 }
