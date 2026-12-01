@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-10-31",
-    "canonical_urls": [
-      "https://developer.nvidia.com/blog/build-a-validated-kubernetes-runtime-for-nvidia-dynamo",
-      "https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands",
-      "https://the-decoder.com/beekeeping-tips-and-wrestling-advice-can-train-ai-models-to-sabotage-oversight",
-      "https://huggingface.co/blog/nvidia/nemotron-halloween",
-      "https://the-decoder.com/openai-raises-just-11-billion-of-its-30-billion-target-as-big-investors-lose-their-ai-appetite"
-    ],
-    "article_hashes": [
-      "869014b81cc7bf413692aea332bf10351d00857fecebc4f85ace63b2cc47dcef",
-      "cfb4189f31938d74a87ffcf0f7ae2d39af6c45b093a1823203f51d657dec2c12",
-      "0dba2ec5e221e34e7057b4398332be232af71752c2842e4af30715f701d7e85c",
-      "037154e824aaff256e14aef2b586c0e511965e0336f47b9c77c9f940acb09baf",
-      "1af62d2c517fb1e0dab72fa34f68d7d697ee2f0df9463e7be05edcc2cfc0f8eb"
-    ],
-    "titles": [
-      "Build a Validated Kubernetes Runtime for NVIDIA Dynamo",
-      "Run AI Models for Edge Application Development with Just a Few Commands",
-      "Beekeeping tips and wrestling advice can train AI models to sabotage oversight",
-      "nemotron-halloween",
-      "OpenAI raises just $11 billion of its $30 billion target as big investors lose their AI appetite"
-    ],
-    "smtp_accepted_at_utc": "2026-10-31T16:19:37.797561Z"
-  },
-  {
     "digest_date_local": "2026-11-01",
     "canonical_urls": [
       "https://the-decoder.com/empathetic-prompts-can-turn-ai-chatbots-into-seemingly-traumatized-conversational-partners",
@@ -742,5 +717,30 @@
       "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data"
     ],
     "smtp_accepted_at_utc": "2026-11-29T19:33:24.316824Z"
+  },
+  {
+    "digest_date_local": "2026-11-30",
+    "canonical_urls": [
+      "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "https://openai.com/business/customer-stories/netomi-2026"
+    ],
+    "article_hashes": [
+      "ed60d4891512b20520fab4ea99c0e403c3a7641cf2d93460c1ee5d940cd7bf6a",
+      "af6f245f558be2b21504846203abc704c0ee00251e198d5b3306d209db619988",
+      "2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0",
+      "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
+      "c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1"
+    ],
+    "titles": [
+      "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "How agents are reshaping software engineering",
+      "We're rolling out a new model training control for Search Services History.",
+      "State of Open Source on Hugging Face: Fall 2026",
+      "Netomi unlocks the agentic web for the enterprise"
+    ],
+    "smtp_accepted_at_utc": "2026-12-01T00:22:45.918581Z"
   }
 ]
