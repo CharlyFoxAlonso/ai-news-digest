@@ -1,55 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-01",
-    "canonical_urls": [
-      "https://the-decoder.com/empathetic-prompts-can-turn-ai-chatbots-into-seemingly-traumatized-conversational-partners",
-      "https://the-decoder.com/adobe-is-testing-how-well-ai-agents-can-use-editing-tools-like-a-photoshop-professional-would",
-      "https://the-decoder.com/openai-is-steering-chatgpt-users-toward-more-paid-usage",
-      "https://the-decoder.com/openais-upcoming-chat-and-work-merger-in-chatgpt-signals-the-end-of-all-you-can-prompt-pricing",
-      "https://the-decoder.com/google-wants-video-ai-to-understand-what-people-need-as-they-workgoogle-researchers-are-teaching-a-video-assistant-when-to-offer-help"
-    ],
-    "article_hashes": [
-      "7c70fd83fe5fb7a8f305e402109125060f7d45ee65e5dec19848c2b803205d52",
-      "65f557b29c3f5218ed3ca906de0e01a269ba16ab3500e3b7317712218dc8fc56",
-      "3652cac11e26a33bb980f6d1a23cd95fc0e3a2a47a77fedf2237e8a3e75b0ed4",
-      "de0b3bd3407998f361e87cf23a7d979be69e7eb5d71c72d099105f5a995efa19",
-      "c07b9c8a35c66cd0359d7635438fad7d0d471dacfb86c737d63efca4957a59b7"
-    ],
-    "titles": [
-      "Empathetic prompts can turn AI chatbots into seemingly traumatized conversational partners",
-      "Adobe is testing how well AI agents can use editing tools like a Photoshop professional would",
-      "OpenAI is steering ChatGPT users toward more paid usage",
-      "OpenAI's upcoming chat-and-work merger in ChatGPT signals the end of all-you-can-prompt pricing",
-      "Google wants video AI to understand what people need as they work"
-    ],
-    "smtp_accepted_at_utc": "2026-11-01T17:14:55.729129Z"
-  },
-  {
-    "digest_date_local": "2026-11-02",
-    "canonical_urls": [
-      "https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one",
-      "https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos",
-      "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
-      "https://openai.com/index/grid-protectors-program",
-      "https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map"
-    ],
-    "article_hashes": [
-      "6663ba9af98ba4a1d59dbfed12280ed40009d8c74e533d776a587e0ab24a459e",
-      "a840098ac4436b9824e7b305f2fb513e561ede9e9a959f1de66d9420e8d788fa",
-      "996c88dfa31d64c0a9d691ce9aa9d84c870ff31a54172125d0220f44806491fe",
-      "5d33ed0c66ace544e65f6063efa96737fd184e0288033033361ae48877b21fc8",
-      "fb338bda1aab8560d19147c86091c3443075a4902bc12ab52dfba11a959449de"
-    ],
-    "titles": [
-      "Making Kubernetes AI-Ready for NVIDIA Vera Rubin on Day One",
-      "Build World Models for Interactive Simulation with NVIDIA Cosmos",
-      "The latest AI news we announced in October 2026",
-      "Introducing the Grid Protectors Program",
-      "Support New AI Frameworks Faster Using NVIDIA Workload Map"
-    ],
-    "smtp_accepted_at_utc": "2026-11-02T20:53:04.241132Z"
-  },
-  {
     "digest_date_local": "2026-11-03",
     "canonical_urls": [
       "https://blogs.nvidia.com/blog/ai-semiconductor-fabs",
@@ -742,5 +692,30 @@
       "Netomi unlocks the agentic web for the enterprise"
     ],
     "smtp_accepted_at_utc": "2026-12-01T00:22:45.918581Z"
+  },
+  {
+    "digest_date_local": "2026-12-02",
+    "canonical_urls": [
+      "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+      "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+      "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"
+    ],
+    "article_hashes": [
+      "ebd0cfe65adb5a4c41385e2e3d19d25498e6af2a71919051a5ec8dd65aa0e296",
+      "068f78636796e5b6ebeb2c339d9822eb68ff0675ee3b58389e950cb1ac40ab3a",
+      "d6f9aa998252f104c03f9621fa3c86465009e2821bf968fa91dd52b03ce3bc2e",
+      "49f1c76ba4385c2802b690a3dfb6f8d23241ec8f78825171229c0453a3e932bf",
+      "c0c7287ee59eac7c7b5bdd8b95b3edd52ef17f0b2099ef8cbc7e048b7cb63375"
+    ],
+    "titles": [
+      "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
+    ],
+    "smtp_accepted_at_utc": "2026-12-02T09:28:18.442750Z"
   }
 ]
