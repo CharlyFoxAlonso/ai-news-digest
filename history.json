@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-04",
-    "canonical_urls": [
-      "https://developer.nvidia.com/blog/how-nvidia-factory-operations-blueprint-coordinates-ai-agents-to-investigate-production-issues",
-      "https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes",
-      "https://openai.com/index/openai-to-acquire-pierre",
-      "https://openai.com/index/daybreak-red-aws-govcloud",
-      "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor"
-    ],
-    "article_hashes": [
-      "73bbcb2d707df5a349975be7dfcdccd3f3f35c995219c3bedf1239d741eb1feb",
-      "1f522e8436ab4f4eb31b9e2105bc535c6d10a4a95909372661fba05cc0211b7c",
-      "1be4fdd8e6ca80f0ec0127711bf05d7cfcd7194eac7f7e3b9f6a7d04824358c9",
-      "a3433e936d2c04bfa7722c64f05b5efdfdc6024634f8a182254f80d5e66c1036",
-      "32d4e91d243ef07f0795379b14445becfcb04565dd858a765f3d75a5b4c512ce"
-    ],
-    "titles": [
-      "How NVIDIA Factory Operations Blueprint Coordinates AI Agents to Investigate Production Issues",
-      "Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes",
-      "OpenAI to acquire Pierre Computer Company, Inc.",
-      "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out"
-    ],
-    "smtp_accepted_at_utc": "2026-11-04T18:52:52.545175Z"
-  },
-  {
     "digest_date_local": "2026-11-05",
     "canonical_urls": [
       "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os",
@@ -717,5 +692,30 @@
       "How Leave a Nest’s CIO caught an outdated slide with his dot"
     ],
     "smtp_accepted_at_utc": "2026-12-03T13:52:18.947175Z"
+  },
+  {
+    "digest_date_local": "2026-12-04",
+    "canonical_urls": [
+      "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+      "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+      "https://openai.com/index/expanding-ai-access-california-government",
+      "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"
+    ],
+    "article_hashes": [
+      "173dc41b4f6961ff07ddb7d362862d5ef1dac344514a4e81e8f7760e6783c745",
+      "d468bc9f4b51526f7b6b64a28cc9900dedfd6df615fee31f8858df9e2006782f",
+      "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
+      "4d233fcb8e8623e42c81533aa36e71a1b20aa163cce71afc55645dbe31423765",
+      "36e724c1e0046a5ffbb9e27e003c49cce45f5119da58d9a611d2f27345f61fa6"
+    ],
+    "titles": [
+      "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "Expanding AI access for California’s public servants",
+      "Ash: a leading Physical AI model built for the edge",
+      "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’"
+    ],
+    "smtp_accepted_at_utc": "2026-12-04T19:54:53.221040Z"
   }
 ]
