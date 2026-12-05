@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-05",
-    "canonical_urls": [
-      "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os",
-      "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
-      "https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk",
-      "https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory",
-      "https://blogs.nvidia.com/blog/memory-full-stack-codesign"
-    ],
-    "article_hashes": [
-      "5ef5685b9690ae6c5fed696ecd7bdfe9370750ab39113e27a0e4c4c207b55633",
-      "485654c1f98a7cdcb6064f6e64d0e23046003494af425773d67115f9624ac235",
-      "1f284cf74f35c5cb7fd54f7276b8b096f3ae978939bcba397546a82945c10582",
-      "7a4fd1de9b53747b5e4cc10efd2a4b78cf890ca3e48e9cbbbb2dea74068be5e0",
-      "064fb88520fa5af6f591c843bd577c61ee6e0e174fcff59e762fc98fd76762f5"
-    ],
-    "titles": [
-      "Configure, Certify, and Operate Kubernetes GPU Clusters with NVIDIA DSX OS",
-      "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "The Wizard of Open Weights: Chris Alexiuk Makes AI Easy With Open Models",
-      "Five Ways NVIDIA Co-Design Maximizes the Value of Every Byte in the AI Factory",
-      "More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge"
-    ],
-    "smtp_accepted_at_utc": "2026-11-05T19:01:04.500494Z"
-  },
-  {
     "digest_date_local": "2026-11-06",
     "canonical_urls": [
       "https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective",
@@ -717,5 +692,30 @@
       "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’"
     ],
     "smtp_accepted_at_utc": "2026-12-04T19:54:53.221040Z"
+  },
+  {
+    "digest_date_local": "2026-12-05",
+    "canonical_urls": [
+      "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "https://machinelearning.apple.com/research/core-contextual-representations",
+      "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
+      "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast",
+      "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half"
+    ],
+    "article_hashes": [
+      "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
+      "09daa45a3d75643fd2b9c6985987ad5c3b0fe48a5e268fadf5a635861ded16e4",
+      "471f8ba4f661a20bf60553791cdba174f1d9e519036d126cea1027faf5fd3a31",
+      "d0f5335d54fe0a5bedf574a7809989924fbb98df806a7b7705bf4a17dbf0e197",
+      "5a92993896ffe33ca75417bfd43fbc4e5281da79919683f268d9961dfef0d7b1"
+    ],
+    "titles": [
+      "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half"
+    ],
+    "smtp_accepted_at_utc": "2026-12-05T19:31:29.894104Z"
   }
 ]
