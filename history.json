@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-06",
-    "canonical_urls": [
-      "https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective",
-      "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks",
-      "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents",
-      "https://openai.com/index/partnering-with-hacktron",
-      "https://huggingface.co/blog/allenai/toyblocks"
-    ],
-    "article_hashes": [
-      "581dcf5cabc7cf1758ba78bbd20e50cc8bace3c99f071e7bb3a0ade49080f981",
-      "0676c12db8f0f583e52d70063b46f3fe0d6769d69c1e43089dbe5afd6ec9198e",
-      "cb9b318f703a0f1ab64226f6e35b5889d7d249c630ee29106952fded701edbbc",
-      "a0a44ed09dc9a1089b4e099f4e0fbf8e71ea906b8e386a1df3e114e9f9678292",
-      "5a90caffb2c87d2e6e8eb5c3f6e99436fe1d4b1da4789f4c2ad70b79f5a9dd5d"
-    ],
-    "titles": [
-      "Accelerating Reinforcement Learning Weight Refit with the Reshard Collective",
-      "How NVIDIA Open Source Tools Are Helping Researchers Build Next-Generation 6G Networks",
-      "Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Agents",
-      "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-      "ToyBlocks: A controlled world for robot learning and evaluation"
-    ],
-    "smtp_accepted_at_utc": "2026-11-06T18:30:26.264873Z"
-  },
-  {
     "digest_date_local": "2026-11-07",
     "canonical_urls": [
       "https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus",
@@ -717,5 +692,30 @@
       "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half"
     ],
     "smtp_accepted_at_utc": "2026-12-05T19:31:29.894104Z"
+  },
+  {
+    "digest_date_local": "2026-12-06",
+    "canonical_urls": [
+      "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",
+      "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up",
+      "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
+      "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world",
+      "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web"
+    ],
+    "article_hashes": [
+      "9c1dad6382d78742c7fb6ed3155d7011859a8e1fc6ec5429e253c0da8608dc2b",
+      "6e0b179f1f3202407b0a7b95973906fbe576df31000cf0470d3780074b1fa4ae",
+      "00328415ffa3539420ffb86b92fcd9043f0d43d3cfccb50d71d269e0a0ecafa8",
+      "2f29d46b82f2663b13e281ddeeb792f538b010e9cb74b219a4a7ced770c7c260",
+      "5568f32dd94880c9cac0c35e57915a035fa32429cdf6dc5e4097638c704c27e5"
+    ],
+    "titles": [
+      "Less news coverage pushed Claude users to seek more voting guidance",
+      "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "AI models may be building Plato's vision of one shared factual world",
+      "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
+    ],
+    "smtp_accepted_at_utc": "2026-12-06T19:30:15.591559Z"
   }
 ]
