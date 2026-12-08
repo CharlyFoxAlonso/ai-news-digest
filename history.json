@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-07",
-    "canonical_urls": [
-      "https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus",
-      "https://the-decoder.com/ai-auditors-catch-most-agent-misbehavior-but-flood-reviewers-with-false-alarms-new-study-finds",
-      "https://the-decoder.com/the-gap-between-open-and-closed-ai-models-in-cyber-capabilities-keeps-shrinking",
-      "https://the-decoder.com/nine-ai-agents-tried-autonomous-research-on-open-questions-from-us-national-labs-and-none-passed-the-experts-bar",
-      "https://the-decoder.com/openai-lands-an-11-billion-funding-round-but-has-to-court-dentists-for-more-capital"
-    ],
-    "article_hashes": [
-      "4e0aa3919fe104e56d23bd7addfd83989e40da5c9ac72ff3022c9b62b228a195",
-      "84a90cf43a8e57ada4dbbc1029ce2bbbeb25bcd9f495b8968ca4b8e8bb5b6381",
-      "95a6adf3fa16115df5745bd0b1d40f658367bdb4924e9fd9cbeddee6ef36af26",
-      "7e973ee05646ee77bbea813902f7f7b8df7822a1d2cfe6bb248c286b9753a18a",
-      "9d4df9d6340e650e4955bbdf67b8ff194e09a0476886db898d88c6f042716624"
-    ],
-    "titles": [
-      "Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs",
-      "AI auditors catch most agent misbehavior but flood reviewers with false alarms, new study finds",
-      "The gap between open and closed AI models in cyber capabilities keeps shrinking",
-      "Nine AI agents tried autonomous research on open questions from US national labs and none passed the experts' bar",
-      "OpenAI lands an $11 billion funding round, but has to court dentists for more capital"
-    ],
-    "smtp_accepted_at_utc": "2026-11-07T16:59:53.584003Z"
-  },
-  {
     "digest_date_local": "2026-11-08",
     "canonical_urls": [
       "https://the-decoder.com/the-inventor-of-the-bitter-lesson-has-a-bitter-lesson-for-llm-scaling-enthusiasts",
@@ -717,5 +692,30 @@
       "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
     ],
     "smtp_accepted_at_utc": "2026-12-06T19:30:15.591559Z"
+  },
+  {
+    "digest_date_local": "2026-12-07",
+    "canonical_urls": [
+      "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check",
+      "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules"
+    ],
+    "article_hashes": [
+      "3004f5d5b76a50efbb48e37601e7cb4f07e68b1377b6b3443989c51c23c6ac95",
+      "8c371d069bd292e63ca4336573d9af5d71e81383d1695be867eb0b7ada918cd5",
+      "cc0676b033594f75df681dc0125908dd81d7d7e9648d8181b2292dda571cfa99",
+      "1b7216e1499600c0682a40463d6691f739b85c1b94697b29d5830d84f99e893e",
+      "eb4d73a9601e10c95ef082170a07e85bd24dc4bab61cbd05ad2e99d5e3119a26"
+    ],
+    "titles": [
+      "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+      "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules"
+    ],
+    "smtp_accepted_at_utc": "2026-12-08T00:48:07.700240Z"
   }
 ]
