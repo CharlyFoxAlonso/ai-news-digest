@@ -1,27 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-08",
-    "canonical_urls": [
-      "https://the-decoder.com/the-inventor-of-the-bitter-lesson-has-a-bitter-lesson-for-llm-scaling-enthusiasts",
-      "https://the-decoder.com/andrej-karpathy-built-a-curated-video-platform-in-a-weekend-using-claude-and-20-years-of-hacker-news",
-      "https://the-decoder.com/ai-coding-agents-still-need-human-cleanup-on-nearly-three-out-of-four-tasks-in-a-real-world-test",
-      "https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation"
-    ],
-    "article_hashes": [
-      "1b39555ff242a3fb7786918a12f14c85d81ec66ef94779a42b85323db8699949",
-      "4f97b9d47a9b669ec689c6036384c3ebde43e22b87ee65eefd7d298ff635d2c5",
-      "9fb4a71d0f611290ec1f0e5b992ef130071f48ccef787a6ea4ade10d9d5b57a4",
-      "9b2b98b397f0c161a4c413c6a62be6cfa9e7cbb5c995c7cdf9aa3ca204de14c6"
-    ],
-    "titles": [
-      "The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts",
-      "Andrej Karpathy built a curated video platform in a weekend using Claude and 20 years of Hacker News",
-      "AI coding agents still need human cleanup on nearly three out of four tasks in a real-world test",
-      "Anthropic pushes ahead with pre-Thanksgiving IPO despite tech selloff, accepts lower valuation"
-    ],
-    "smtp_accepted_at_utc": "2026-11-08T17:15:07.968734Z"
-  },
-  {
     "digest_date_local": "2026-11-09",
     "canonical_urls": [
       "https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration",
@@ -717,5 +695,30 @@
       "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules"
     ],
     "smtp_accepted_at_utc": "2026-12-08T00:48:07.700240Z"
+  },
+  {
+    "digest_date_local": "2026-12-08",
+    "canonical_urls": [
+      "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+      "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+      "https://openai.com/index/vulnerability-response-with-ai"
+    ],
+    "article_hashes": [
+      "6cad49a270ff9675e820c6aa4296576e42f9634fd643498cbb04752b0ae40d26",
+      "515ad748ff1bd072b28fd10cb28292db53e656d3f13ebd383f2c68a2191e9722",
+      "65949432abcb606cdc9b2665bf24ce55abaf5948fc40f3aaeb1c88039eb9338f",
+      "4be7f359805b1b5a3fd2589765b7565c2f16ed009f7aeceacd9591cea09aa119",
+      "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a"
+    ],
+    "titles": [
+      "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "Scaling a coordinated response to critical vulnerabilities"
+    ],
+    "smtp_accepted_at_utc": "2026-12-08T22:38:41.925420Z"
   }
 ]
