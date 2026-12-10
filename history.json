@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-09",
-    "canonical_urls": [
-      "https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration",
-      "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "https://blogs.nvidia.com/blog/korean-startup-investments-msit",
-      "https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5",
-      "https://blogs.nvidia.com/blog/korea-secure-agentic-ai"
-    ],
-    "article_hashes": [
-      "698f0868e7dfb4466fa9ba553bfd72446c3287769c2c6eeb82db13c1890f3276",
-      "caa9073cefb43725f1a58e80c726b61b1142cf3c90f98b3ffe382a94354b7081",
-      "86c270bf47b54ff7a1abd1cad344610cca6284cfddc8db763b2e14f14e1fcb8c",
-      "2379109f43cc3c2befa8b74a0aba6da4683b833faf439122743e232fb7ef3853",
-      "77625322d468416753cd2c75a15149130e9fac1180cfa7924128d741c71ab51f"
-    ],
-    "titles": [
-      "From Chips to Skills, NVIDIA and Korea Expand Sovereign AI Collaboration",
-      "ChatGPT Enterprise now available in AWS Marketplace",
-      "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum",
-      "Make a Robot Arm Feel Weightless with NVIDIA Holoscan 5",
-      "Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA"
-    ],
-    "smtp_accepted_at_utc": "2026-11-09T21:38:23.361383Z"
-  },
-  {
     "digest_date_local": "2026-11-10",
     "canonical_urls": [
       "https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale",
@@ -720,5 +695,30 @@
       "Scaling a coordinated response to critical vulnerabilities"
     ],
     "smtp_accepted_at_utc": "2026-12-08T22:38:41.925420Z"
+  },
+  {
+    "digest_date_local": "2026-12-09",
+    "canonical_urls": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "https://openai.com/index/violence-interventions-in-chatgpt",
+      "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+      "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    ],
+    "article_hashes": [
+      "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13",
+      "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688",
+      "9aaa3714ce73d7126d38cbb6fd0357227840ca3e19df23203b05498194216ec6",
+      "7ef6d4e6a23f3948f63dc942e6894fd9247d3a96b01815eac2b9f7977bed4ede",
+      "28093f77227eb7cb76965558baee4e02d5d7ea6da693f7c451a11c054f1ef74f"
+    ],
+    "titles": [
+      "Try your Google AI Ultra plan in eligible coding agents",
+      "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+    ],
+    "smtp_accepted_at_utc": "2026-12-10T01:45:13.462936Z"
   }
 ]
