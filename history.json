@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-12",
-    "canonical_urls": [
-      "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade",
-      "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming",
-      "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "https://machinelearning.apple.com/research/theoretical-limits-alignment"
-    ],
-    "article_hashes": [
-      "84ec87286cb35a64f463f0646caa372ff180d409581b33a91619e73354134567",
-      "d6d23163b98ddfa1ea7abe70bc203135c9b8d10c4c268a6dbaa304f2c460d6b1",
-      "bb315cafa402d8202158b92c80fb3b631d48dc04c903437f557bc009a7871f52",
-      "4922ca6fb0dd92994c349853518621d0422aac137e6c9a194fc01e08fc5408aa",
-      "c42330bc780a526148da04cd54d03f779fb331d39e566c30676f4fb8a6886d94"
-    ],
-    "titles": [
-      "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW",
-      "Holiday Extras is rethinking what it can build with Codex",
-      "Theoretical Limits of Language Model Alignment"
-    ],
-    "smtp_accepted_at_utc": "2026-11-12T19:09:31.873250Z"
-  },
-  {
     "digest_date_local": "2026-11-13",
     "canonical_urls": [
       "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm",
@@ -695,5 +670,30 @@
       "Training the next Olmo with Google Cloud TPUs"
     ],
     "smtp_accepted_at_utc": "2026-12-11T04:46:52.032098Z"
+  },
+  {
+    "digest_date_local": "2026-12-12",
+    "canonical_urls": [
+      "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+      "https://openai.com/index/introducing-gpt-6-3-astra",
+      "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode",
+      "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load",
+      "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029"
+    ],
+    "article_hashes": [
+      "cfa0ae296747d5718ef96563e2a36632be3f11c53d5e5410e1efe44ffa09f58a",
+      "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
+      "b0297d0fde206e38f169e720f2c917ac14f4e291644a67f9ece61eff22096df8",
+      "8ca10c77d7fc7973e4b240b91c6df3dd90bb8da655648da333a9b4789cd4f7dc",
+      "27708954f5de81293ec4458547f590ed19fe2029be0ac71fae69bb24c68ac949"
+    ],
+    "titles": [
+      "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "Introducing GPT‑6.3 Astra",
+      "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+      "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029"
+    ],
+    "smtp_accepted_at_utc": "2026-12-12T04:31:49.420999Z"
   }
 ]
