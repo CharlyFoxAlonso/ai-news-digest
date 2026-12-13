@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-13",
-    "canonical_urls": [
-      "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm",
-      "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "https://openai.com/index/introducing-chatgpt-wallet",
-      "https://developer.nvidia.com/blog/adapt-human-motion-for-robots-with-nvidia-soma-retargeter",
-      "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place"
-    ],
-    "article_hashes": [
-      "afe19bd014a42e97b97bbdc4c5dc105188fae4f3a1474d657aece48d02efda34",
-      "6841e619fcd7e8d9370258a227590a244c9afe604f7f173c18d14806c323db86",
-      "7d4d71d056da02862d0b2ec1b87dadd7019731481c576401840bf8ff718ee663",
-      "a50f32ed0276415adad3963b3e820b84c89f929edf022b03ca09ae1f89f018f0",
-      "cdc8eef67bc55a0d0fa5ca86f75a39576cb4cd55b8ad20129c59ea60f80062cd"
-    ],
-    "titles": [
-      "When One GPU Isn’t Enough: Serving GLM-5.3 Across Two NVIDIA DGX Stations with vLLM",
-      "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "Introducing ChatGPT Wallet",
-      "Adapt Human Motion for Robots with NVIDIA SOMA Retargeter",
-      "Build a Robot Pick-and-Place Simulation with SimReady Assets"
-    ],
-    "smtp_accepted_at_utc": "2026-11-13T18:47:21.468409Z"
-  },
-  {
     "digest_date_local": "2026-11-14",
     "canonical_urls": [
       "https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla",
@@ -695,5 +670,30 @@
       "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029"
     ],
     "smtp_accepted_at_utc": "2026-12-12T04:31:49.420999Z"
+  },
+  {
+    "digest_date_local": "2026-12-13",
+    "canonical_urls": [
+      "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
+      "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts",
+      "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money",
+      "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds",
+      "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo"
+    ],
+    "article_hashes": [
+      "1fd17eed7e36c4ee650c34b64006cee6f2dfe26c980af95d8e8985c32d195ef0",
+      "4978b92cf0a4f988a7db2f856bbe08ae2fb3b798b7dc1d17111c2cfd8b37be3a",
+      "8069736e96c5642a76e9ab97c8e6f1bab2f54ad058a00ff485b7f49ec02fff24",
+      "73d81a6c03b6aff4735be2bbdafa9dd7ccb26040a6724cffc13cba245400d076",
+      "cd06e44d9dd57f6f33b4c38ef26f8cec008975b82a462f797fa0984ed2b14838"
+    ],
+    "titles": [
+      "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "Real-world business test shows leading AI agents still cannot turn a profit",
+      "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO"
+    ],
+    "smtp_accepted_at_utc": "2026-12-13T03:19:24.173012Z"
   }
 ]
