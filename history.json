@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-14",
-    "canonical_urls": [
-      "https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla",
-      "https://the-decoder.com/gemini-4-carbon-takes-the-matharena-crown-but-costs-15-times-more-than-gpt-6-1-sol",
-      "https://developer.nvidia.com/blog/run-gpu-powered-black-hole-interferometry-with-nvidia-cuphoton",
-      "https://the-decoder.com/runways-open-source-praxis-1-turns-video-ai-into-a-robot-controller",
-      "https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas"
-    ],
-    "article_hashes": [
-      "b46b6bb43e745acd7c60d611c5a21bcaa0e6cf04f7a8461fa0b53e1f8750ebb4",
-      "da064ff05244322e2a50470cb8230f0da249bf580e9d812e47eb7f58a29c8bbd",
-      "8fc5d8ced20e6bdd730b9858c029668d7f70fe36ad7091bfc5dbd570f4fe5aa8",
-      "456ace67e0015fb35982e18291cde43d75fea447a9113a6f2f1983a95fa51638",
-      "fbc50dc6203beec2f155bc3c6cc61564fe57805afc1991f1fb0c4ed076b0d9b7"
-    ],
-    "titles": [
-      "Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA",
-      "Gemini 4 Carbon takes the MathArena crown but costs 15 times more than GPT-6.1 Sol",
-      "Run GPU-Powered Black Hole Interferometry with NVIDIA cuPhoton",
-      "Runway's open-source Praxis-1 turns video AI into a robot controller",
-      "Faster Scientific Simulations with New FP64 Algorithms in NVIDIA cuBLAS"
-    ],
-    "smtp_accepted_at_utc": "2026-11-14T17:18:58.491652Z"
-  },
-  {
     "digest_date_local": "2026-11-15",
     "canonical_urls": [
       "https://the-decoder.com/meituan-releases-a-1-6-trillion-parameter-agent-model-that-never-touched-an-nvidia-gpu",
@@ -695,5 +670,30 @@
       "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO"
     ],
     "smtp_accepted_at_utc": "2026-12-13T03:19:24.173012Z"
+  },
+  {
+    "digest_date_local": "2026-12-14",
+    "canonical_urls": [
+      "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
+      "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
+      "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds",
+      "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams",
+      "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai"
+    ],
+    "article_hashes": [
+      "df2455592bc214f3d718cbf8d7cd14abaf453dce23f9a8694ceccc64b3538208",
+      "395ea0fa0036398f88f830f9f14c94850548b1a1b1f6dc44bb1a9ddb0b9549ef",
+      "c7d7b73c27a6cefc46458725ce0a911059762969988d67dc9a2586e18e3ede4d",
+      "944d4ac71ec7cee6d099ab3ca88b15016da2e19910e2ae5ae97ddf1f3a9f2817",
+      "dd0b47c8dd34b29a307da5c290ca4ac99622727117396cdab287ad164f3c52a6"
+    ],
+    "titles": [
+      "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "How decades of human management research could guide the design of AI agent teams",
+      "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\""
+    ],
+    "smtp_accepted_at_utc": "2026-12-14T03:45:53.777835Z"
   }
 ]
