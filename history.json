@@ -1,30 +1,5 @@
 [
   {
-    "digest_date_local": "2026-11-15",
-    "canonical_urls": [
-      "https://the-decoder.com/meituan-releases-a-1-6-trillion-parameter-agent-model-that-never-touched-an-nvidia-gpu",
-      "https://the-decoder.com/anthropics-claude-fable-5-2-doesnt-generate-images-it-paints-them",
-      "https://the-decoder.com/firm-linked-to-jensen-huangs-ex-lover-reportedly-brokered-nearly-12-billion-in-nvidia-chip-orders-for-china",
-      "https://the-decoder.com/australias-central-bank-finds-ai-hitting-young-workers-first-especially-in-software-and-customer-service",
-      "https://the-decoder.com/anthropic-ceo-amodei-admits-theres-a-huge-uncertainty-in-whats-going-to-happen-next-year-days-before-a-record-ipo"
-    ],
-    "article_hashes": [
-      "a720dacef8969fc0afab63c3b8b5d0635bc6dd7a37e828ffff59b16548fe2979",
-      "63175f90faa0b2db66a22863a5c52bbefcea5ec617a3718b18bc928f26ce63ef",
-      "b652366d4a49aac68ff75fe7df8f183d2cff69d6fb773cee0ad81c1fdc3182a3",
-      "7e59a840b84001132496f1f517b043609155adf9cb8f5630011aaaa741d3da53",
-      "17fc6ede4247840a5e90abe04f6b76a018279c56672d2589aac14a74258da963"
-    ],
-    "titles": [
-      "Meituan releases a 1.6-trillion-parameter agent model that never touched an Nvidia GPU",
-      "Anthropic's Claude Fable 5.2 doesn't generate images, it paints them",
-      "Firm linked to Jensen Huang's ex-lover reportedly brokered nearly $12 billion in Nvidia chip orders for China",
-      "Australia's central bank finds AI hitting young workers first, especially in software and customer service",
-      "Anthropic CEO Amodei admits \"there's a huge uncertainty in what's going to happen next year\" days before a record IPO"
-    ],
-    "smtp_accepted_at_utc": "2026-11-15T17:59:43.093434Z"
-  },
-  {
     "digest_date_local": "2026-11-16",
     "canonical_urls": [
       "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0",
@@ -695,5 +670,30 @@
       "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\""
     ],
     "smtp_accepted_at_utc": "2026-12-14T03:45:53.777835Z"
+  },
+  {
+    "digest_date_local": "2026-12-15",
+    "canonical_urls": [
+      "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+      "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
+      "https://openai.com/index/is-insurance-the-answer",
+      "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "https://openai.com/index/norad-tracks-santa-2026"
+    ],
+    "article_hashes": [
+      "1bbfacbf7e00fdfc8d140d18184065641d1527ac7f243cee9da60c228c8f2b85",
+      "c9a6d2ed2a6eb64e1e335fc1c535d53e45745bd8bba2044c342497983dc6b977",
+      "07658956d3a447949aaa42a85203b590dac7c5815a5bfaf086ad7426a5294f7d",
+      "227cc7531f91ba329ec0cb52b84216692c125f8d9f3c099323749a13f77a1b01",
+      "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a"
+    ],
+    "titles": [
+      "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+      "Is insurance the answer?",
+      "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+    ],
+    "smtp_accepted_at_utc": "2026-12-15T08:57:07.861718Z"
   }
 ]
